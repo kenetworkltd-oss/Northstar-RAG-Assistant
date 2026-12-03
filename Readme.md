@@ -22,7 +22,7 @@ The assistant uses three sample company documents:
 
 ## Architecture
 
-![RAG Architecture](architecture/rag_architecture.png)
+![RAG Architecture](architecture/rag_architecture.jpeg)
 
 ## How It Works
 
