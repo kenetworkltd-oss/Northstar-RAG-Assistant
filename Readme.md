@@ -21,7 +21,7 @@ The assistant uses three sample company documents:
 - `Northstar_IT_Security_Guide.txt`
 
 ## Architecture
-<img src="rag_architecture.jpeg" alt="RAG Architecture" width="600">
+<img src="rag_architecture.jpeg" alt="RAG Architecture" width="400">
 
 ## How It Works
 
