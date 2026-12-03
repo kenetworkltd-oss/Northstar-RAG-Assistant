@@ -4,7 +4,7 @@
 A **no-code Retrieval-Augmented Generation (RAG) project** built with Dify Cloud. It allows users to ask questions about company documents and receive AI-generated answers grounded in the uploaded knowledge base.
 
 ## Live Demo
-![RAG Architecture](rag_architecture.jpeg)
+[Try Live Demo](https://udify.app/chat/EsO9adwrElyAaosf)
 
 ## Technology Stack
 - **Dify Cloud** – No-code AI application development
@@ -21,8 +21,7 @@ The assistant uses three sample company documents:
 - `Northstar_IT_Security_Guide.txt`
 
 ## Architecture
-
-![RAG Architecture](architecture/rag_architecture.jpeg)
+<img src="rag_architecture.jpeg" alt="RAG Architecture" width="600">
 
 ## How It Works
 
